@@ -67,7 +67,7 @@ github-analyzer/
 5. **Wait for complete setup** (first run takes longer):
    ```
    ✅ Starting Ollama service...
-   ✅ Pulling Gemma2 model... (may take 5-10 minutes)
+   ✅ Pulling Gemma2 model... (may take 1-2 minutes)
    ✅ Starting web application...
    ✅ Server running on port 3000
    ```
