@@ -82,7 +82,7 @@ github-analyzer/
 ### Basic Workflow
 
 1. **🔍 Search Repositories**
-   - Enter any GitHub username (e.g., "octocat", "torvalds")
+   - Enter any GitHub username (e.g., "octocat", "anushka192001")
    - Click "Analyze Repositories"
    - Wait for AI to analyze each repository
 
