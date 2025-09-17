@@ -17,7 +17,7 @@ A comprehensive Docker-based application that analyzes GitHub repositories using
 - 🐳 **Fully Dockerized**: Easy setup and deployment
 - ⚡ **Real-time Status**: Live AI service monitoring
 - 📱 **Mobile Responsive**: Works on all devices
-- -  **Fast and efficient responses**: The system ensures fast and efficient lookups by caching previously requested user profiles by someone else using mongodb.
+- **Fast and efficient responses**: The system ensures fast and efficient lookups by caching previously requested user profiles by someone else using mongodb.
 
 ## 📁 Project Structure
 
