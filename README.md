@@ -5,6 +5,7 @@ A comprehensive Docker-based application that analyzes GitHub repositories using
 ![GitHub Analyzer](https://img.shields.io/badge/AI_Powered-Gemma2-blue?style=for-the-badge)
 ![Docker](https://img.shields.io/badge/Docker-Ready-blue?style=for-the-badge&logo=docker)
 ![Node.js](https://img.shields.io/badge/Node.js-Express-green?style=for-the-badge&logo=node.js)
+![MongoDB](https://img.shields.io/badge/MongoDB-Used-green?style=for-the-badge&logo=mongodb)
 
 ## ✨ Features
 
@@ -16,6 +17,7 @@ A comprehensive Docker-based application that analyzes GitHub repositories using
 - 🐳 **Fully Dockerized**: Easy setup and deployment
 - ⚡ **Real-time Status**: Live AI service monitoring
 - 📱 **Mobile Responsive**: Works on all devices
+- -  **Fast and efficient responses**: The system ensures fast and efficient lookups by caching previously requested user profiles by someone else using mongodb.
 
 ## 📁 Project Structure
 
