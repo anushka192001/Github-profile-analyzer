@@ -18,6 +18,9 @@ A comprehensive Docker-based application that analyzes GitHub repositories using
 - 📱 **Mobile Responsive**: Works on all devices
 
 
+
+![GitHub AI Analyzer Demo](github-ai-analyzer_Qp4agLFr-ezgif.com-video-to-gif-converter.gif)
+
 ## 📁 Project Structure
 
 ```
